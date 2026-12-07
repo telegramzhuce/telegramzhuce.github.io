@@ -125,4 +125,4 @@ iPad 版 Telegram 的布局和 iPhone 不同，设置入口在左侧栏，不在
 
 同一个账号在多个设备登录时，语言设置会同步，但输入法不会。手机上用中文输入法，电脑上还是要自己装，这一点别搞混。
 
-相关阅读：[Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办](/articles/telegram-chang-jian-wen-ti/)、[Telegram 注册后必做的 3 步安全设置](/articles/deng-lu-hou-bi-zuo-3-bu/)、[接码号是什么？Telegram 注册接码怎么用](/articles/jie-ma-hao-shi-shen-me/)。
+相关阅读：[Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办](/articles/2026-11-03-telegram-chang-jian-wen-ti/)、[Telegram 注册后必做的 3 步安全设置](/articles/2026-11-04-deng-lu-hou-bi-zuo-3-bu/)、[接码号是什么？Telegram 注册接码怎么用](/articles/2026-11-05-jie-ma-hao-shi-shen-me/)。

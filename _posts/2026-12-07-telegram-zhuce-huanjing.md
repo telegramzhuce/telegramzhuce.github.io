@@ -141,4 +141,4 @@ Telegram 对注册请求的 IP 有风控判断，重点看两件事：这个 IP 
 
 这六项都对上，注册成功率会高很多。剩下收不到码的情况，多半是号码本身的问题，换号比死磕快。
 
-相关阅读：[Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办](/articles/telegram-chang-jian-wen-ti/)、[接码号是什么？Telegram 注册接码怎么用](/articles/jie-ma-hao-shi-shen-me/)、[Telegram 注册后必做的 3 步安全设置](/articles/deng-lu-hou-bi-zuo-3-bu/)。
+相关阅读：[Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办](/articles/2026-11-03-telegram-chang-jian-wen-ti/)、[接码号是什么？Telegram 注册接码怎么用](/articles/2026-11-05-jie-ma-hao-shi-shen-me/)、[Telegram 注册后必做的 3 步安全设置](/articles/2026-11-04-deng-lu-hou-bi-zuo-3-bu/)。
