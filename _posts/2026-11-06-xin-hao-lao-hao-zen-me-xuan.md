@@ -8,14 +8,9 @@ date: 2026-11-06 09:30:00 +0800
 image: /assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp
 ---
 
-
-![新号和老号怎么选？Telegram 账号年龄差在哪 · 封面图](/assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp)
-
 ## 一句话结论
 
 **要便宜走量 → 选新号（¥3.04 起）；要长期稳定用 → 选老号（¥22 起）；只想自己注册 → 用自有手机号（¥0）。**
-
-![新号和老号怎么选？Telegram 账号年龄差在哪 · 要点速览](/assets/images/xin-hao-lao-hao-zen-me-xuan-points.webp)
 
 新号 vs 老号对比
 
@@ -27,11 +22,15 @@ image: /assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp
 | 典型用途 | 批量注册、收验证码、走量 | 长期挂机、介意年龄 |
 | 推荐度 | 量大选它 | 稳选它 |
 
+![新号和老号怎么选？Telegram 账号年龄差在哪 · 封面图](/assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp)
+
 ## 为什么老号贵
 
 老号贵在「账号年龄」。Telegram 对刚注册的账号会做更多风控判断——设备、IP、行为模式都会影响。注册时间越长，账号越不容易被判定为异常注册，使用门槛越低。
 
 所以 **¥3.04 和 ¥22 的差价，买的其实是「年龄」和「稳定性」**。
+
+![新号和老号怎么选？Telegram 账号年龄差在哪 · 要点速览](/assets/images/xin-hao-lao-hao-zen-me-xuan-points.webp)
 
 ## 怎么选最划算
 

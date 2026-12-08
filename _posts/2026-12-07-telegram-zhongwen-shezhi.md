@@ -8,9 +8,6 @@ date: 2026-12-07 09:30:00 +0800
 image: /assets/images/telegram-zhongwen-shezhi-cover.webp
 ---
 
-
-![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 封面图](/assets/images/telegram-zhongwen-shezhi-cover.webp)
-
 ## 三种改中文的方式
 
 Telegram 的界面语言不是写死的，可以随时切换。常见的三种方式：
@@ -20,8 +17,6 @@ Telegram 的界面语言不是写死的，可以随时切换。常见的三种�
 3. 跟随系统语言（手机系统是中文，客户端自动显示中文）
 
 第一种最省事，但不是所有版本都有。第二种通用性最好。第三种适合不想折腾的人，缺点是部分翻译可能不完整。
-
-![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 要点速览](/assets/images/telegram-zhongwen-shezhi-points.webp)
 
 iPhone 端设置
 
@@ -33,6 +28,8 @@ iPhone 端设置
 
 这个链接是社区维护的官方语言包入口，iOS 上跳转偶尔会被拦截，多试一次或者复制到 Telegram 的收藏夹再点。
 
+![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 封面图](/assets/images/telegram-zhongwen-shezhi-cover.webp)
+
 ## 安卓端设置
 
 安卓的路径和 iOS 基本一致：
@@ -42,6 +39,8 @@ iPhone 端设置
 安卓的部分定制版本（比如某些国产应用商店下载的版本）会把语言选项藏得比较深，或者在首次启动时就问你要不要用中文。如果找不到语言入口，同样可以用语言包链接：在浏览器打开 `t.me/setlanguage/zhcncc`，选择用 Telegram 打开。
 
 安卓还有一个细节：如果系统语言是中文，但 Telegram 显示英文，说明客户端没有跟随系统。这时候不要等它自动变，手动去语言列表里选一次，选完就会记住。
+
+![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 要点速览](/assets/images/telegram-zhongwen-shezhi-points.webp)
 
 ## Windows 和 Mac 桌面端
 

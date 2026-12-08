@@ -8,9 +8,6 @@ date: 2026-12-07 10:10:00 +0800
 image: /assets/images/telegram-zhuce-huanjing-cover.webp
 ---
 
-
-![Telegram 注册前的环境准备：手机号、网络、设备怎么配才不容易受限 · 封面图](/assets/images/telegram-zhuce-huanjing-cover.webp)
-
 ## 先看清失败发生在哪一步
 
 注册 Telegram 只有三步：填手机号 → 收验证码 → 填姓名完成注册。失败也只可能发生在三步里的某一步。
@@ -18,8 +15,6 @@ image: /assets/images/telegram-zhuce-huanjing-cover.webp
 走完第一步就卡住的，是手机号或网络的问题。填了号码一直等不到码的，是短信通道的问题。收到码填进去提示「验证码无效」或「操作太频繁」的，是设备或频率的问题。
 
 把失败点定位清楚，再对着下面几节找原因，比盲目重试有效得多。
-
-![Telegram 注册前的环境准备：手机号、网络、设备怎么配才不容易受限 · 要点速览](/assets/images/telegram-zhuce-huanjing-points.webp)
 
 手机号：三种来源的差别
 
@@ -32,6 +27,8 @@ image: /assets/images/telegram-zhuce-huanjing-cover.webp
 如果这个账号要长期用，建议直接用实体卡。如果只是批量注册、做短期用途，接码号成本最低，但要接受「号可能随时掉」这个前提。
 
 国内号码收不到验证码，常见原因有三个：运营商拦截境外短信、短时间内反复请求被限流、号码本身被 Telegram 标记。前两个换时间再试就行，第三个只能换号。
+
+![Telegram 注册前的环境准备：手机号、网络、设备怎么配才不容易受限 · 封面图](/assets/images/telegram-zhuce-huanjing-cover.webp)
 
 ## 网络：IP 比节点速度更重要
 
@@ -49,6 +46,8 @@ Telegram 对注册请求的 IP 有风控判断，重点看两件事：这个 IP 
 - 同一个 IP 不要连续注册多个账号，间隔开时间
 
 节点速度不是关键，IP 干净度才是。一个延迟两百毫秒但干净的 IP，比一个延迟五十毫秒但被标记的 IP 好用得多。
+
+![Telegram 注册前的环境准备：手机号、网络、设备怎么配才不容易受限 · 要点速览](/assets/images/telegram-zhuce-huanjing-points.webp)
 
 ## 设备：一机一号最稳
 

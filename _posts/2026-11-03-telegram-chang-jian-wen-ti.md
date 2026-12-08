@@ -8,9 +8,6 @@ date: 2026-11-03 09:30:00 +0800
 image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 ---
 
-
-![Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办 · 封面图](/assets/images/telegram-chang-jian-wen-ti-cover.webp)
-
 ## Telegram 注册要花钱吗
 
 注册本身不花钱（Telegram 官方免费），但要手机号收验证码：
@@ -21,15 +18,17 @@ image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 
 自己注册成本最低，批量场景可选接码平台，介意养号时间可直接买老号。
 
-![Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办 · 要点速览](/assets/images/telegram-chang-jian-wen-ti-points.webp)
-
 收不到验证码短信怎么办
 
 常见原因：运营商拦截国际短信、号码被大量注册、填错国家代码、频繁请求触发限流。先核对国家代码（中国大陆 +86），再等 10-15 分钟重试，仍失败换一个号码。
 
+![Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办 · 封面图](/assets/images/telegram-chang-jian-wen-ti-cover.webp)
+
 ## 提示「该手机号已被注册」
 
 该号码已被他人注册过 Telegram。点「忘记密码」尝试重置登录；无法重置就换新号码。付费接码平台优先选「未注册过」的号段。
+
+![Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办 · 要点速览](/assets/images/telegram-chang-jian-wen-ti-points.webp)
 
 ## 登录后被限制/封禁怎么办
 

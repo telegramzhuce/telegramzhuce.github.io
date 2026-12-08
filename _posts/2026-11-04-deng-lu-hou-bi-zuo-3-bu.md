@@ -8,14 +8,9 @@ date: 2026-11-04 09:30:00 +0800
 image: /assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp
 ---
 
-
-![Telegram 注册后必做的 3 步安全设置，防封防找回 · 封面图](/assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp)
-
 ## 为什么注册完必须马上设置
 
 Telegram 注册成功不等于万事大吉。**两步验证密码**是保护账号的第一道闸门——不开启的话，任何人拿到你的验证码就能登录。注册完成后第一时间做下面三件事，能避开绝大多数封号、丢号风险。
-
-![Telegram 注册后必做的 3 步安全设置，防封防找回 · 要点速览](/assets/images/deng-lu-hou-bi-zuo-3-bu-points.webp)
 
 第一步：开启两步验证密码
 
@@ -24,12 +19,16 @@ Telegram 注册成功不等于万事大吉。**两步验证密码**是保护账�
 - 不设 = 账号只剩一道验证码保护，泄露即失守
 - 设了 = 即使有人拿到登录验证码，也过不了这一步
 
+![Telegram 注册后必做的 3 步安全设置，防封防找回 · 封面图](/assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp)
+
 ## 第二步：绑定自己的邮箱
 
 注册账号默认绑定的多是接码号/虚拟号，找回账号时很被动。注册完尽快绑上自己的邮箱（QQ 邮箱也能绑 Telegram）。
 
 - 绑了自己的邮箱 = 以后找回账号有凭据
 - 不绑 = 账号找回只能靠手机号，而接码号是临时的
+
+![Telegram 注册后必做的 3 步安全设置，防封防找回 · 要点速览](/assets/images/deng-lu-hou-bi-zuo-3-bu-points.webp)
 
 ## 第三步：24 小时后清理陌生设备
 
