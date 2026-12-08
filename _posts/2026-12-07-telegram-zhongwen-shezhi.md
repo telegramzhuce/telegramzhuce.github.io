@@ -30,6 +30,8 @@ iPhone 端设置
 
 ![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 封面图](/assets/images/telegram-zhongwen-shezhi-cover.webp)
 
+![三个端各怎么改成中文](/assets/images/2026-12-07-telegram-zhongwen-shezhi-steps.webp)
+
 ## 安卓端设置
 
 安卓的路径和 iOS 基本一致：
@@ -69,6 +71,8 @@ Telegram Web（web.telegram.org）也是同样的路径：左上角菜单 → Se
 **语言包不完整。** 部分菜单项、系统提示、错误信息没有被翻译，会保留英文。这不是设置失败，是翻译覆盖率的问题，换个语言包也一样。核心功能的中文是完整的，日常使用没影响。
 
 **点错了语言。** 语言列表里选项很多，容易点到「Chinese (Traditional)」或者别的语言。繁体中文也能用，只是用词习惯不同，比如「设置」会显示成「設定」，「频道」显示成「頻道」。想换回简体，重新进语言列表选一次就行。
+
+![改完还是英文怎么办](/assets/images/2026-12-07-telegram-zhongwen-shezhi-faq.webp)
 
 ## 语言包链接要注意安全
 

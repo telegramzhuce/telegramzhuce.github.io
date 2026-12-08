@@ -24,6 +24,8 @@ image: /assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp
 
 ![新号和老号怎么选？Telegram 账号年龄差在哪 · 封面图](/assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp)
 
+![新号和老号怎么选](/assets/images/2026-11-06-xin-hao-lao-hao-zen-me-xuan-compare.webp)
+
 ## 为什么老号贵
 
 老号贵在「账号年龄」。Telegram 对刚注册的账号会做更多风控判断——设备、IP、行为模式都会影响。注册时间越长，账号越不容易被判定为异常注册，使用门槛越低。
@@ -39,6 +41,8 @@ image: /assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp
 - **需要固定国家**：巴西、利比里亚、巴拉圭等档位，¥7.70 左右
 - **要长期挂机用**：直接看 1-10 年老号档（¥22 起），省去养号时间
 - **介意账号年龄**：混合稳定国家老号 ¥28.60，最稳档
+
+![按用途匹配号龄](/assets/images/2026-11-06-xin-hao-lao-hao-zen-me-xuan-table.webp)
 
 ## 一个提醒
 

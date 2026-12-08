@@ -30,6 +30,8 @@ image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 
 ![Telegram 注册常见问题：收不到验证码、登录受限、被封怎么办 · 要点速览](/assets/images/telegram-chang-jian-wen-ti-points.webp)
 
+![注册卡住最常见的三个](/assets/images/2026-11-03-telegram-chang-jian-wen-ti-faq.webp)
+
 ## 登录后被限制/封禁怎么办
 
 新号极易触发风控。首登后别立刻加群群发，静置 12-24 小时；开启两步验证、绑自己的邮箱；用干净 IP。若已被封，在登录页提交申诉。
@@ -41,6 +43,8 @@ image: /assets/images/telegram-chang-jian-wen-ti-cover.webp
 ## 两步验证怎么开启
 
 设置 → 隐私与安全 → 两步验证 → 设置密码 → 绑定恢复邮箱。密码 12 位以上字母数字混合，邮箱填自己常用的，丢号能找回。
+
+![两步验证怎么开](/assets/images/2026-11-03-telegram-chang-jian-wen-ti-steps.webp)
 
 ## 账号被封怎么申诉
 

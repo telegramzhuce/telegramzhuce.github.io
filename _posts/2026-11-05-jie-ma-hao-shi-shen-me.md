@@ -35,12 +35,16 @@ Telegram 注册/登录需要手机号收验证码。用自己真实的 +86 号�
 
 ![接码号是什么？Telegram 注册接码怎么用 · 要点速览](/assets/images/jie-ma-hao-shi-shen-me-points.webp)
 
+![用接码号注册的流程](/assets/images/2026-11-05-jie-ma-hao-shi-shen-me-steps.webp)
+
 ## 使用要点
 
 - 接码链接本质是**一次性**的，别当成长期短信接收器
 - 注册后 12-24 小时再改名、换头像，先休息一天
 - 别一上来就加十几个群、发几百条消息，号活不过一天
 - 手机端注册后 24 小时内绑定自己的手机号更稳
+
+![公用号和独享号差在哪](/assets/images/2026-11-05-jie-ma-hao-shi-shen-me-compare.webp)
 
 ## 最容易踩的坑
 
