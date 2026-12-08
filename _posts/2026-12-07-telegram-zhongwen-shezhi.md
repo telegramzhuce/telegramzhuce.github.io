@@ -5,7 +5,11 @@ description: Telegram 默认是英文界面，改成中文有三种方式：客�
 category: 使用教程
 tags: [使用教程, 中文设置, 界面]
 date: 2026-12-07 09:30:00 +0800
+image: /assets/images/telegram-zhongwen-shezhi-cover.webp
 ---
+
+
+![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 封面图](/assets/images/telegram-zhongwen-shezhi-cover.webp)
 
 ## 三种改中文的方式
 
@@ -17,7 +21,9 @@ Telegram 的界面语言不是写死的，可以随时切换。常见的三种�
 
 第一种最省事，但不是所有版本都有。第二种通用性最好。第三种适合不想折腾的人，缺点是部分翻译可能不完整。
 
-## iPhone 端设置
+![Telegram 中文界面怎么设置：iPhone、安卓、电脑三端完整步骤 · 要点速览](/assets/images/telegram-zhongwen-shezhi-points.webp)
+
+iPhone 端设置
 
 打开 Telegram，点右下角「Settings」（设置）。
 

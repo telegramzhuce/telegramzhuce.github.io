@@ -5,13 +5,19 @@ description: Telegram 新号（接码号）和老号（1-10 年）价格差好�
 category: 账号选购
 tags: [账号选购, 老号, 新号, 注册方式]
 date: 2026-11-06 09:30:00 +0800
+image: /assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp
 ---
+
+
+![新号和老号怎么选？Telegram 账号年龄差在哪 · 封面图](/assets/images/xin-hao-lao-hao-zen-me-xuan-cover.webp)
 
 ## 一句话结论
 
 **要便宜走量 → 选新号（¥3.04 起）；要长期稳定用 → 选老号（¥22 起）；只想自己注册 → 用自有手机号（¥0）。**
 
-## 新号 vs 老号对比
+![新号和老号怎么选？Telegram 账号年龄差在哪 · 要点速览](/assets/images/xin-hao-lao-hao-zen-me-xuan-points.webp)
+
+新号 vs 老号对比
 
 | 维度 | 新号（接码号） | 老号（1-10 年） |
 |------|--------------|----------------|

@@ -5,13 +5,19 @@ description: Telegram 注册成功后立刻做这三件事：开启两步验证�
 category: 使用教程
 tags: [注册后设置, 两步验证, 使用教程]
 date: 2026-11-04 09:30:00 +0800
+image: /assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp
 ---
+
+
+![Telegram 注册后必做的 3 步安全设置，防封防找回 · 封面图](/assets/images/deng-lu-hou-bi-zuo-3-bu-cover.webp)
 
 ## 为什么注册完必须马上设置
 
 Telegram 注册成功不等于万事大吉。**两步验证密码**是保护账号的第一道闸门——不开启的话，任何人拿到你的验证码就能登录。注册完成后第一时间做下面三件事，能避开绝大多数封号、丢号风险。
 
-## 第一步：开启两步验证密码
+![Telegram 注册后必做的 3 步安全设置，防封防找回 · 要点速览](/assets/images/deng-lu-hou-bi-zuo-3-bu-points.webp)
+
+第一步：开启两步验证密码
 
 进入 **设置 → 隐私与安全 → 两步验证**，设置一个只有你知道的密码。
 
