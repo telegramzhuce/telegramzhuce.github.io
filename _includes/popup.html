@@ -1,0 +1,54 @@
+<!-- 首次访问弹窗：引导到商城 -->
+<div class="popup-overlay" id="site-popup" hidden>
+  <div class="popup-box" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <button class="popup-close" id="popup-close" type="button" aria-label="关闭弹窗">×</button>
+    <div class="popup-badge" aria-hidden="true">🎁</div>
+    <h3 class="popup-title" id="popup-title">首次访问，领专属优惠</h3>
+    <p class="popup-desc">本站账号现货直发、自动发货、质保首次登录。新客在商城下单可享专属优惠，点击按钮直达选购。</p>
+    <div class="popup-actions">
+      <a class="popup-btn popup-btn-primary" href="https://shop.xinkonyun.cc/products" target="_blank" rel="nofollow noopener">去商城选购 ↗</a>
+      <button class="popup-btn popup-btn-ghost" id="popup-dismiss" type="button">暂不需要</button>
+    </div>
+    <label class="popup-remember">
+      <input type="checkbox" id="popup-remember"> 不再提示
+    </label>
+  </div>
+</div>
+<script>
+(function () {
+  var KEY = 'site_popup_dismissed';
+  var el = document.getElementById('site-popup');
+  var remember = document.getElementById('popup-remember');
+  if (!el) return;
+
+  function close() {
+    el.hidden = true;
+    if (remember && remember.checked) {
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    }
+  }
+
+  // 已关闭过且勾选了不再提示，则直接跳过
+  try {
+    if (localStorage.getItem(KEY) === '1') return;
+  } catch (e) {}
+
+  // 首次访问延迟 1.2s 弹出
+  setTimeout(function () { el.hidden = false; }, 1200);
+
+  var closeBtn = document.getElementById('popup-close');
+  var dismissBtn = document.getElementById('popup-dismiss');
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  if (dismissBtn) dismissBtn.addEventListener('click', close);
+
+  // 点击遮罩关闭
+  el.addEventListener('click', function (e) {
+    if (e.target === el) close();
+  });
+
+  // ESC 关闭
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !el.hidden) close();
+  });
+})();
+</script>

@@ -1198,3 +1198,61 @@ body:not(.hd-body) .footer-meta { border-top: 1px solid #dce9ff; padding-top: 16
 body:not(.hd-body) .footer-meta a { color: #1268ff; }
 body:not(.hd-body) .citrus-scene { display: none; }
 /* ============ 内页覆盖结束 ============ */
+
+/* ============ 首次访问弹窗 ============ */
+.popup-overlay {
+  position: fixed; inset: 0; z-index: 9999;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  background: rgba(8, 24, 38, .55);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  opacity: 0; visibility: hidden; transition: opacity .3s var(--ease), visibility .3s;
+}
+.popup-overlay:not([hidden]) { opacity: 1; visibility: visible; }
+.popup-box {
+  position: relative; width: min(420px, 100%);
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 22px;
+  padding: 30px 28px 24px; text-align: center;
+  box-shadow: 0 30px 80px rgba(0, 30, 60, .3);
+  transform: translateY(14px) scale(.97); transition: transform .3s var(--ease);
+}
+.popup-overlay:not([hidden]) .popup-box { transform: none; }
+.popup-close {
+  position: absolute; top: 12px; right: 14px;
+  width: 32px; height: 32px; border: 0; border-radius: 50%;
+  background: var(--line-soft, #eef3fb); color: var(--muted);
+  font-size: 20px; line-height: 1; cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.popup-close:hover { background: var(--line); color: var(--ink); }
+.popup-badge {
+  width: 64px; height: 64px; margin: 0 auto 14px;
+  display: grid; place-items: center; font-size: 32px;
+  background: var(--green-soft, #eef7ff); border-radius: 18px;
+}
+.popup-title { font-size: 20px; font-weight: 850; margin: 0 0 10px; color: var(--ink); }
+.popup-desc { font-size: 14px; line-height: 1.7; color: var(--muted); margin: 0 0 20px; }
+.popup-actions { display: flex; flex-direction: column; gap: 10px; }
+.popup-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 12px 20px; border-radius: 14px;
+  font-size: 15px; font-weight: 800; cursor: pointer;
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+}
+.popup-btn-primary {
+  color: #fff; background: linear-gradient(135deg, var(--deep-1, #0f63ff) 0%, var(--deep-3, #0aa5ff) 100%);
+  border: 0; box-shadow: 0 14px 30px var(--shadow, rgba(18,104,255,.3));
+}
+.popup-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 40px var(--shadow, rgba(18,104,255,.4)); }
+.popup-btn-ghost { background: transparent; color: var(--cyan); border: 1.5px solid var(--line); }
+.popup-btn-ghost:hover { border-color: var(--cyan); }
+.popup-remember {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  margin-top: 16px; font-size: 12.5px; color: var(--muted); cursor: pointer;
+}
+.popup-remember input { accent-color: var(--cyan); width: 14px; height: 14px; }
+@media (max-width: 480px) {
+  .popup-box { padding: 26px 20px 20px; border-radius: 18px; }
+}
+/* ============ 弹窗结束 ============ */
